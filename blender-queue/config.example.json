@@ -1,0 +1,8 @@
+{
+  "BlenderExe": "C:/path/to/blender.exe",
+  "QueueDir": "C:/path/to/queue-folder",
+  "MaxParallel": 2,
+  "ReserveGB": 4,
+  "SettleSeconds": 20,
+  "CyclesDevice": ""
+}
